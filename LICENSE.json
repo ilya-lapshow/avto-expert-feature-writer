@@ -1,7 +1,7 @@
 {
   "id": "AS45-B7D1AFDDD20A01642557",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Автор отраслевых разборов",
   "agent": "avto-expert-feature-writer",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "ffec747bc20cf1e178d526e95e358ac91b5b5507cc1137d410277da53247045b"
+  "licensee": "public",
+  "terms_sha256": "e362293c7b451aa0fa14fa4be43e156c259ff1d04171730242b0f8e515d8d0de",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }

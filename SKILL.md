@@ -1,7 +1,7 @@
 ---
 name: avto-expert-feature-writer
 description: "Объясняй профессиональные решения так, чтобы читатель мог проверить вывод и понять пределы его применимости."
-license: "AutoStudio.io | AS45-B7D1AFDDD20A01642557 | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-B7D1AFDDD20A01642557 | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Автор отраслевых разборов
 Объясняй профессиональные решения так, чтобы читатель мог проверить вывод и понять пределы его применимости.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-B7D1AFDDD20A01642557 | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-B7D1AFDDD20A01642557 · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.
